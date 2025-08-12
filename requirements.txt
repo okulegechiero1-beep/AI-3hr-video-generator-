@@ -1,0 +1,10 @@
+streamlit
+requests
+pillow
+ffmpeg-python
+moviepy
+diffusers==0.24.1
+transformers
+accelerate
+safetensors
+gradio
